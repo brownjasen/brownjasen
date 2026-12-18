@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+ <title id="title">Jasen</title>
+ <desc id="desc">Developer portfolio; desktop tools, full-stack applications and practical engineering.</desc>
+ <defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1220"/><stop offset=".65" stop-color="#111A2D"/><stop offset="1" stop-color="#123B48"/></linearGradient>
+  <linearGradient id="fade"><stop stop-color="#50E3C2" stop-opacity=".9"/><stop offset="1" stop-color="#50E3C2" stop-opacity=".05"/></linearGradient>
+  <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" stroke="#50E3C2" stroke-opacity=".085" stroke-width="1" fill="none"/></pattern>
+  <clipPath id="clip"><rect width="1200" height="320" rx="22"/></clipPath>
+ </defs>
+ <g clip-path="url(#clip)" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect x="790" width="410" height="320" fill="url(#grid)"/>
+  <circle cx="1084" cy="151" r="188" stroke="#50E3C2" stroke-opacity=".08" stroke-width="1.5" fill="none"/>
+  <circle cx="1084" cy="151" r="223" stroke="#50E3C2" stroke-opacity=".045" stroke-width="1.5" fill="none"/>
+  <rect x="0" y="0" width="8" height="320" fill="#50E3C2"/>
+  <rect x="60" y="60" width="70" height="4" rx="2" fill="url(#fade)"/>
+  <text x="60" y="91" fill="#50E3C2" font-size="15" font-weight="700" letter-spacing="2">BROWNJASEN  /  DEVELOPER PORTFOLIO</text>
+  <text x="60" y="174" fill="#F2F6FF" font-weight="700" font-size="80" letter-spacing="-1.8">Jasen</text>
+  <text x="60" y="217" fill="#BACBE0" font-weight="400" font-size="24">Desktop software &amp; full-stack applications</text>
+  <g transform="translate(60 246)"><rect width="93.5" height="35" rx="17.5" fill="#50E3C2" fill-opacity=".10" stroke="#50E3C2" stroke-opacity=".36"/><text x="46.75" y="23" fill="#50E3C2" text-anchor="middle" font-size="12" font-weight="700" letter-spacing=".6">DESKTOP</text></g>
+<g transform="translate(163.5 246)"><rect width="119" height="35" rx="17.5" fill="#50E3C2" fill-opacity=".10" stroke="#50E3C2" stroke-opacity=".36"/><text x="59.5" y="23" fill="#50E3C2" text-anchor="middle" font-size="12" font-weight="700" letter-spacing=".6">FULL STACK</text></g>
+<g transform="translate(292.5 246)"><rect width="127.5" height="35" rx="17.5" fill="#50E3C2" fill-opacity=".10" stroke="#50E3C2" stroke-opacity=".36"/><text x="63.75" y="23" fill="#50E3C2" text-anchor="middle" font-size="12" font-weight="700" letter-spacing=".6">ENGINEERING</text></g>
+  <g transform="translate(820 52)">
+<rect x="10" y="20" width="300" height="210" rx="22" fill="#0b1729" stroke="#50E3C2" stroke-opacity=".44" stroke-width="2"/>
+<path d="M10 62H310" stroke="#50E3C2" stroke-opacity=".28"/>
+<circle cx="31" cy="41" r="4" fill="#50E3C2"/><circle cx="46" cy="41" r="4" fill="#73a7b6"/><circle cx="61" cy="41" r="4" fill="#34566d"/>
+<path d="M75 114 47 139 75 164M133 114 161 139 133 164M116 105 94 175" fill="none" stroke="#50E3C2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="194" y="89" width="91" height="13" rx="6.5" fill="#29606b"/><rect x="194" y="117" width="65" height="9" rx="4.5" fill="#4d7d86"/><rect x="194" y="137" width="80" height="9" rx="4.5" fill="#284e60"/><rect x="194" y="157" width="56" height="9" rx="4.5" fill="#284e60"/>
+<rect x="194" y="177" width="82" height="29" rx="9" fill="#163b40" stroke="#50E3C2" stroke-opacity=".4"/>
+<path d="m210 192 5 5 10-11" fill="none" stroke="#50E3C2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="234" y="197" font-size="11" fill="#bceee6" font-weight="600">BUILD</text>
+</g>
+  <rect x=".75" y=".75" width="1198.5" height="318.5" rx="21.25" fill="none" stroke="#50E3C2" stroke-opacity=".24" stroke-width="1.5"/>
+ </g>
+</svg>
