@@ -16,9 +16,9 @@
       <a href="https://github.com/brownjasen/OpenShell">
         <img src="https://raw.githubusercontent.com/brownjasen/OpenShell/main/docs/branding/readme-banner.svg" alt="OpenShell" width="100%">
       </a>
-      <h3><a href="https://github.com/brownjasen/OpenShell">OpenShell</a></h3>
-      <p>SSH / SFTP 桌面工作台：终端、会话管理、文件传输与远程资源监控。</p>
-      <p><code>Java</code> <code>Swing</code> <code>Maven</code></p>
+      <h3><a href="https://github.com/brownjasen/OpenShell">OpenShell v2</a></h3>
+      <p>轻量 SSH / SFTP 桌面工作台：多标签终端、文件管理与独立传输队列、远程资源监控；Windows 单文件分发。</p>
+      <p><code>Go</code> <code>Wails 2</code> <code>React</code> <code>TypeScript</code></p>
       <a href="https://github.com/brownjasen/OpenShell">Source / 源码</a> · <a href="https://github.com/brownjasen/OpenShell/releases">Releases / 发行版</a>
     </td>
     <td width="50%" valign="top">
@@ -37,8 +37,8 @@
 
 | Desktop / 桌面 | Frontend / 前端 | Backend / 后端 | Data / 数据 |
 | :--- | :--- | :--- | :--- |
-| `Java` `Swing` | `Vue 3` `JavaScript` | `Java` `Spring Boot` | `MySQL` `JPA` |
-| SSH · SFTP · Maven | Vite · REST APIs | RESTful services | Relational storage |
+| `Go` `Wails` `Java` | `React` `Vue 3` `TypeScript` | `Go` `Java` `Spring Boot` | `MySQL` `JPA` |
+| SSH · SFTP · xterm.js | Vite · REST APIs | RESTful services | Relational storage |
 
 ## Repository index / 仓库索引
 
